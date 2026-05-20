@@ -1,0 +1,17 @@
+# 🌌 溯光引擎 (V2.0 架构) 说明书
+
+## 🛑 第一区：核心代码区 (绝对不要删)
+- **包含**：`main.py`, `dashboard.py`, `.env`, 以及 `ai/`, `engine/`, `state/`, `utils/`, `rag/`, `tools/` 文件夹。
+- **作用**：大楼的承重墙和电线。平时别动它们，除非你要写新代码。
+
+## 🌍 第二区：世界设定区 (写好别动)
+- **包含**：`config/world.json`, `config/characters.json`, `config/arcs.txt`, `config/PROJECT_CONTEXT.txt`, 以及 `prompts/` 文件夹。
+- **作用**：AI 的圣经。如果 AI 写出来的设定不对，就来这里改。重置世界时千万别删这里！
+
+## 🧠 第三区：动态状态区 (自动读写，需定期格式化)
+- **包含**：`state/current_arc.txt`, `state/character_states.json`, `state/climax_state.txt`，以及 `config/relationships.json`, `config/emotions.json`。
+- **作用**：AI 脑子里记住的当前剧情进度和人物关系。每次开新书，必须用脚本把它们清零。
+
+## 🗑️ 第四区：产物与废稿区 (随时焚毁)
+- **包含**：`chapters/`, `summaries/`, `memory/`, `rag_database/`, `logs/`, `timeline/` 文件夹。
+- **作用**：生成的正文和日志。看它们不爽，随时用重置脚本全部删掉。

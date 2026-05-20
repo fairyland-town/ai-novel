@@ -1,0 +1,58 @@
+{
+  "罗文": {
+    "role_type": "主角",
+    "gender": "男",
+    "sanity": 57,
+    "darkness_value": 43,
+    "is_alive": 1,
+    "description": "红发平民，热血冲动，手持无名断剑【天火】。为了保护同伴强行唤醒断剑，心脏被当做蒸汽动力炉，侵蚀度达到43%的边缘线。"
+  },
+  "席恩": {
+    "role_type": "核心引路人",
+    "gender": "男",
+    "sanity": 85,
+    "darkness_value": 30,
+    "is_alive": 1,
+    "description": "【黑衣死神】。冷酷理性，下手狠辣，但在基地里是个温柔的重度洁癖男妈妈。武器为怀表化作的双刃。"
+  },
+  "伊芙": {
+    "role_type": "女主角",
+    "gender": "女",
+    "sanity": 80,
+    "darkness_value": 20,
+    "is_alive": 1,
+    "description": "【猩红圣女】。银发三无少女，重度甜食控，武器为喷吐红色蒸汽的血色巨型镰刀。"
+  },
+  "派克": {
+    "role_type": "辅助破门人",
+    "gender": "男",
+    "sanity": 90,
+    "darkness_value": 0,
+    "is_alive": 1,
+    "description": "战五渣，极度胆小悲观，但能在绝境中手稳地完成微米级线缆短接和战地急救。"
+  },
+  "诺克斯": {
+    "role_type": "反抗军总长",
+    "gender": "男",
+    "sanity": 10,
+    "darkness_value": 100,
+    "is_alive": 1,
+    "description": "活了三百年的瞎眼老怪物，侵蚀度100%却未暴走，身体由灰烬和齿轮拼凑，背负着三百年的绝望。"
+  },
+  "奥菲莉亚": {
+    "role_type": "帝国女武神",
+    "gender": "女",
+    "sanity": 60,
+    "darkness_value": 80,
+    "is_alive": 1,
+    "description": "极端的秩序狂热者，优雅的施虐狂。拥有完美受体肉身，崇尚残酷的阶级秩序。"
+  },
+  "乌尔班": {
+    "role_type": "最终BOSS",
+    "gender": "男",
+    "sanity": 0,
+    "darkness_value": 100,
+    "is_alive": 1,
+    "description": "帝国枢机主教，下半身已化为机械并与大教堂锅炉物理连接，靠抽取神血续命的疯狂统治者。"
+  }
+}
